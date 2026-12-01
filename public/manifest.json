@@ -1,0 +1,40 @@
+{
+  "manifest_version": 3,
+  "name": "VibeSec Auditor — Cybersécurité pour Vibe Coders",
+  "short_name": "VibeSec",
+  "version": "1.0.0",
+  "description": "Analyse passive et détaillée des failles de cybersécurité (en-têtes, secrets exposés, cookies, DOM, CORS, JS) pour sécuriser les sites créés en vibe-coding.",
+  "permissions": [
+    "activeTab",
+    "tabs",
+    "scripting",
+    "cookies",
+    "webRequest",
+    "storage"
+  ],
+  "host_permissions": [
+    "http://*/*",
+    "https://*/*"
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "devtools_page": "devtools.html",
+  "action": {
+    "default_title": "VibeSec Auditor — Analyser ce site",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon-16.png",
+      "32": "icons/icon-32.png",
+      "48": "icons/icon-48.png",
+      "128": "icons/icon-128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon-16.png",
+    "32": "icons/icon-32.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  }
+}
